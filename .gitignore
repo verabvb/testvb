@@ -1,0 +1,30 @@
+# Betriebssystem-Dateien
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs und temporäre Dateien
+*.log
+*.tmp
+*.bak
+
+# Node (falls später Build-Tools hinzukommen)
+node_modules/
+dist/
+build/
+
+# Umgebungsvariablen / Secrets
+.env
+.env.*
+
+# Lokale Claude-Code-Einstellungen
+.claude/settings.local.json
